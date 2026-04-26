@@ -108,6 +108,9 @@ After startup:
 - Default local DB is in-memory H2 for fast development
 - For production, switch to PostgreSQL and set a strong `app.jwt.secret`
 
+
+Review by Airtribe
+
 ## Submission Checklist
 
 - [ ] Push code to a **public** GitHub repository
